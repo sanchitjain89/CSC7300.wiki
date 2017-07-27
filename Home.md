@@ -26,13 +26,13 @@ with 22,283 probe sets.
 ### Classification Based on SVM
 ![Classification based on SVM](https://github.com/sanchitjain89/CSC7300/blob/master/Project/ClassificationSVM.PNG)
 
+***
+
 ### Classification Based on Rpart
 ![Classification Based on Rpart](https://github.com/sanchitjain89/CSC7300/blob/master/Project/ClassificationRpart.PNG)
 
 ## Discussion
 Insights into disease-linked processes detectable in peripheral blood are offered by 22 unique genes deferentially expressed in patients with PD versus healthy individuals. ST13 messenger RNA copies are lower in patients with PD than in controls in two independent populations. There was a significant difference of scores in patients with PD versus healthy and disease controls. High scores were significantly associated with increased PD risk The eight probe sets comprising the molecular multi gene marker were ranked among the highly deferentially expressed genes. If a reliable risk predictor of PD can be developed, this will allow clinical trials of drugs designed to prevent PD or to delay the clinical disease onset
-***
-
 
 ## References
 1. http://www.pdf.org/about_pd
