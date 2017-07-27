@@ -13,8 +13,15 @@ Parkinson's disease affects five million people worldwide. The cause is unknown,
 ## Data Description
 The 105 samples total (50 Parkinson's disease, 33 with neurodegenerative diseases other than PD, and 22 healthy controls)
 with 22,283 probe sets. 
+![Data Description](https://github.com/sanchitjain89/CSC7300/blob/master/Project/Data.PNG)
 
 ## Results 
+
+Normalized ![Normalized Box Plot](https://github.com/sanchitjain89/CSC7300/blob/master/Project/Boxplot.png)
+
+![Volcano Plot](https://github.com/sanchitjain89/CSC7300/blob/master/Project/VolcanoPlot.png)
+![Classification based on SVM](https://github.com/sanchitjain89/CSC7300/blob/master/Project/ClassificationSVM.PNG)
+![Classification Based on Rpart](https://github.com/sanchitjain89/CSC7300/blob/master/Project/ClassificationRpart.PNG)
 
 ## Discussion
 Insights into disease-linked processes detectable in peripheral blood are offered by 22 unique genes deferentially expressed in patients with PD versus healthy individuals. ST13 messenger RNA copies are lower in patients with PD than in controls in two independent populations. There was a significant difference of scores in patients with PD versus healthy and disease controls. High scores were significantly associated with increased PD risk. High scores were significantly associated with increased PD risk The eight probe sets comprising the molecular multi gene marker were ranked among the highly deferentially expressed genes. 
