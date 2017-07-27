@@ -20,7 +20,7 @@ with 22,283 probe sets.
 ### Normalized Box plot
 ![Normalized Box Plot](https://github.com/sanchitjain89/CSC7300/blob/master/Project/Boxplot.png)
 
-###Volcano Plot
+### Volcano Plot
 ![Volcano Plot](https://github.com/sanchitjain89/CSC7300/blob/master/Project/VolcanoPlot.png)
 
 ### Classification Based on SVM
