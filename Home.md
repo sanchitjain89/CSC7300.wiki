@@ -35,5 +35,6 @@ with 22,283 probe sets.
 Insights into disease-linked processes detectable in peripheral blood are offered by 22 unique genes deferentially expressed in patients with PD versus healthy individuals. ST13 messenger RNA copies are lower in patients with PD than in controls in two independent populations. There was a significant difference of scores in patients with PD versus healthy and disease controls. High scores were significantly associated with increased PD risk The eight probe sets comprising the molecular multi gene marker were ranked among the highly deferentially expressed genes. If a reliable risk predictor of PD can be developed, this will allow clinical trials of drugs designed to prevent PD or to delay the clinical disease onset
 
 ## References
-1. http://www.pdf.org/about_pd
+1. [Parkinson's disease foundation](http://www.pdf.org/about_pd). 
+
 2. Clemens R. Scherzer, Aron C. Eklund, Lee J. Morse, Zhixiang Liao, Joseph J. Locascio, Daniel Fefer, Michael A. Schwarzschild, Michael G. Schlossmacher, Michael A. Hauser, Jeffery M. Vance, Lewis R. Sudarsky, David G. Standaert, John H. Growdon, Roderick V. Jensen, and Steven R. Gullans; Molecular markers of early Parkinson's disease based on gene expression in blood; PNAS 2007 104 (3) 955-960; doi:10.1073/pnas.0610204104
