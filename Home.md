@@ -5,7 +5,7 @@ Parkinson's disease affects five million people worldwide. The cause is unknown,
 
 ## Methods
 * Log2Transform
-* Differential gene analysis using eBayes. 
+* Differential gene analysis using MAS5. 
 * Heatmap 
 * Volcano Plot
 * Classification (using SVM and rpart)
@@ -17,10 +17,16 @@ with 22,283 probe sets.
 
 ## Results 
 
-Normalized ![Normalized Box Plot](https://github.com/sanchitjain89/CSC7300/blob/master/Project/Boxplot.png)
+### Normalized Box plot
+![Normalized Box Plot](https://github.com/sanchitjain89/CSC7300/blob/master/Project/Boxplot.png)
 
+###Volcano Plot
 ![Volcano Plot](https://github.com/sanchitjain89/CSC7300/blob/master/Project/VolcanoPlot.png)
+
+### Classification Based on SVM
 ![Classification based on SVM](https://github.com/sanchitjain89/CSC7300/blob/master/Project/ClassificationSVM.PNG)
+
+### Classification Based on Rpart
 ![Classification Based on Rpart](https://github.com/sanchitjain89/CSC7300/blob/master/Project/ClassificationRpart.PNG)
 
 ## Discussion
