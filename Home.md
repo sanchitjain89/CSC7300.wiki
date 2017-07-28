@@ -20,6 +20,9 @@ with 22,283 probe sets.
 ### Normalized Box plot
 ![Normalized Box Plot](https://github.com/sanchitjain89/CSC7300/blob/master/Project/Boxplot.png)
 
+### HeatMap
+![HeatMap](https://github.com/sanchitjain89/CSC7300/blob/master/Project/ComplexMas5HMap.png)
+
 ### Volcano Plot
 ![Volcano Plot](https://github.com/sanchitjain89/CSC7300/blob/master/Project/VolcanoPlot.png)
 
